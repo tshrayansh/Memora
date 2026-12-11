@@ -419,7 +419,7 @@ CEP.falseMemory = (() => {
         lureFalseAlarms,
         accuracy(foils)   ?? 0
       ],
-      colors:  ['#4ec994', '#e05c5c', '#5b8ef0'],
+      colors:  ['#117733', '#CC6677', '#332288'],
       yLabel:  'Response Rate (%)'
     };
   }

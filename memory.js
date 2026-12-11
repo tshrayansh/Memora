@@ -447,7 +447,7 @@ CEP.memory = (() => {
         name:   'Recall',
         values: CONFIG.sequenceLengths.map(len =>
           accuracy(dataset.filter(d => d.sequence_length === len)) ?? 0),
-        color: '#6366f1'
+        color: '#332288'
       },
       seriesB: {
         name:   'Distractor',
@@ -457,7 +457,7 @@ CEP.memory = (() => {
             ? parseFloat((t.filter(d => d.interference_correct === 1).length / t.length * 100).toFixed(1))
             : 0;
         }),
-        color: '#2dd4bf'
+        color: '#117733'
       },
       yLabel: 'Accuracy (%)'
     };

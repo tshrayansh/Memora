@@ -228,15 +228,15 @@
     const cd = mod.getChartData();
 
     const sharedLayout = {
-      title: { text: cd.title, font: { family: 'DM Sans', size: 13, color: '#cbd5e1' }, xref: 'paper', x: 0.02 },
-      paper_bgcolor: 'transparent',
-      plot_bgcolor:  'transparent',
-      font:   { family: 'DM Mono', color: '#cbd5e1', size: 11 },
-      xaxis:  { tickfont: { color: '#94a3b8', size: 11 }, gridcolor: 'rgba(255,255,255,0.05)', zerolinecolor: 'rgba(255,255,255,0.05)', linecolor: 'rgba(255,255,255,0.05)' },
-      yaxis:  { title: { text: cd.yLabel, font: { size: 10, color: '#94a3b8' } }, tickfont: { color: '#94a3b8', size: 11 }, gridcolor: 'rgba(255,255,255,0.05)', zerolinecolor: 'rgba(255,255,255,0.05)', linecolor: 'rgba(255,255,255,0.05)' },
-      margin: { l: 52, r: 16, t: 44, b: 52 },
+      title: { text: cd.title, font: { family: '"Helvetica Neue", Helvetica, Arial, sans-serif', size: 13, color: '#000000' }, xref: 'paper', x: 0.02 },
+      paper_bgcolor: '#FFFFFF',
+      plot_bgcolor:  '#FFFFFF',
+      font:   { family: '"Helvetica Neue", Helvetica, Arial, sans-serif', color: '#555555', size: 12 },
+      xaxis:  { tickfont: { color: '#555555', size: 12 }, gridcolor: 'rgba(0,0,0,0)', zerolinecolor: '#000000', linecolor: '#000000' },
+      yaxis:  { title: { text: cd.yLabel, font: { size: 12, color: '#555555' } }, tickfont: { color: '#555555', size: 12 }, gridcolor: '#CFCFCF', zerolinecolor: '#000000', linecolor: 'rgba(0,0,0,0)' },
+      margin: { l: 56, r: 16, t: 44, b: 52 },
       bargap: 0.28,
-      legend: { font: { color: '#94a3b8', size: 11 }, bgcolor: 'transparent' }
+      legend: { font: { color: '#555555', size: 12 }, bgcolor: 'transparent' }
     };
     const sharedConfig = {
       responsive: true, displaylogo: false,
@@ -302,9 +302,10 @@
     if (filename) {
       const btn = document.getElementById('btn-export');
       const orig = btn.innerHTML;
-      btn.innerHTML = '✓ Downloaded!';
-      btn.style.background = 'linear-gradient(135deg,#34d399,#059669)';
-      setTimeout(() => { btn.innerHTML = orig; btn.style.background = ''; }, 2200);
+      btn.innerHTML = 'Downloaded';
+      btn.style.borderColor = 'var(--ok)';
+      btn.style.color = 'var(--ok)';
+      setTimeout(() => { btn.innerHTML = orig; btn.style.borderColor = ''; btn.style.color = ''; }, 2200);
     }
   });
 

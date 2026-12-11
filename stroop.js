@@ -64,12 +64,12 @@ CEP.stroop = (() => {
       printed in a colored font. Your job is to respond to the
       <em>font color</em> — NOT the word itself.</p>
       <ul>
-        <li>Press <span class="key">R</span> if the font color is <strong style="color:#e05c5c">RED</strong></li>
-        <li>Press <span class="key">B</span> if the font color is <strong style="color:#5b8ef0">BLUE</strong></li>
-        <li>Press <span class="key">G</span> if the font color is <strong style="color:#4ec994">GREEN</strong></li>
+        <li>Press <span class="key">R</span> if the font color is <strong style="color:#B91C1C">RED</strong></li>
+        <li>Press <span class="key">B</span> if the font color is <strong style="color:#1D4ED8">BLUE</strong></li>
+        <li>Press <span class="key">G</span> if the font color is <strong style="color:#117733">GREEN</strong></li>
       </ul>
       <p>Respond as <strong>quickly and accurately</strong> as possible.</p>
-      <div class="warn">⚠ Focus on the <em>color of the ink</em>, not what the word says.</div>
+      <div class="warn">Focus on the <em>color of the ink</em>, not what the word says.</div>
       <p>There are <strong>${CONFIG.trialsPerCondition * 2} trials</strong> total.</p>
     `;
   }
@@ -357,7 +357,7 @@ CEP.stroop = (() => {
         Math.round(mean(congruent.map(t => t.rt_ms))   || 0),
         Math.round(mean(incongruent.map(t => t.rt_ms)) || 0)
       ],
-      colors: ['#4ec994', '#e05c5c'],
+      colors: ['#332288', '#CC6677'],
       yLabel: 'Mean RT (ms)'
     };
   }
