@@ -228,10 +228,10 @@
     const cd = mod.getChartData();
 
     const sharedLayout = {
-      title: { text: cd.title, font: { family: '"Helvetica Neue", Helvetica, Arial, sans-serif', size: 13, color: '#000000' }, xref: 'paper', x: 0.02 },
+      title: { text: cd.title, font: { family: '"Helvetica Neue", Helvetica, Arial, "Liberation Sans", "Noto Sans", system-ui, sans-serif', size: 13, color: '#000000' }, xref: 'paper', x: 0.02 },
       paper_bgcolor: '#FFFFFF',
       plot_bgcolor:  '#FFFFFF',
-      font:   { family: '"Helvetica Neue", Helvetica, Arial, sans-serif', color: '#555555', size: 12 },
+      font:   { family: '"Helvetica Neue", Helvetica, Arial, "Liberation Sans", "Noto Sans", system-ui, sans-serif', color: '#555555', size: 12 },
       xaxis:  { tickfont: { color: '#555555', size: 12 }, gridcolor: 'rgba(0,0,0,0)', zerolinecolor: '#000000', linecolor: '#000000' },
       yaxis:  { title: { text: cd.yLabel, font: { size: 12, color: '#555555' } }, tickfont: { color: '#555555', size: 12 }, gridcolor: '#CFCFCF', zerolinecolor: '#000000', linecolor: 'rgba(0,0,0,0)' },
       margin: { l: 56, r: 16, t: 44, b: 52 },

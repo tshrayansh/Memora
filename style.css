@@ -4,7 +4,15 @@
 .screen { display: none; }
 .screen.active { display: block; }
 
-/* Buttons & interactive controls (DESIGN_SYSTEM.md §8: 0 radius, 1px --rule border, no shadows) */
+.screen-heading {
+  font-size: 1.75rem;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  margin-bottom: 0.75rem;
+}
+@media (min-width: 600px) { .screen-heading { font-size: 2.1rem; } }
+
+/* Buttons & interactive controls (Darsita §8: 0 radius, 1px --rule border, no shadows) */
 .btn, .toggle-btn, .exp-select-card, .stroop-tap-btn {
   font-family: var(--font-sans);
   font-size: 0.9rem;
@@ -44,7 +52,7 @@
 }
 
 /* Form layout */
-.form-card { max-width: var(--measure); }
+.form-card { max-width: 44rem; }
 .form-card-header {
   display: flex;
   align-items: center;
